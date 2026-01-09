@@ -1,0 +1,192 @@
+:root {
+  --bg: #0b0b16;
+  --card: #131327;
+  --purple: #8b5cf6;
+  --text: #e5e5e5;
+  --muted: #9ca3af;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a1a2e, #070711);
+  color: var(--text);
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #1f1f3a;
+}
+
+/* AVATARES */
+.avatar {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+}
+
+.avatar-text h2 {
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+
+.hero-text span {
+  color: var(--purple);
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--purple);
+  color: #fff;
+  transition: 0.3s;
+}
+
+.primary:hover{
+  background: #833AB4;
+  background: linear-gradient(#833ab4,#fd1d1d,#fcb045);
+  transform:translateY(-4px);
+}
+
+.outline {
+  border: 1px solid var(--purple);
+  color: var(--purple);
+}
+
+.avatar-avatar img {
+  width: 250px;
+  border-radius: 50%;
+  border: 5px solid var(--purple);
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.6);
+}
+
+.avatar-avatar img:hover{
+    transform: scale(1.1);
+}
+
+/* SECTIONS */
+section {
+  padding: 50px 20px;
+}
+
+section h3 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+/* ABOUT */
+.about p {
+  color: var(--muted);
+  max-width: 600px;
+}
+
+/* SKILLS */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+}
+
+.skill {
+  background: var(--card);
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid #1f1f3a;
+  transition: 0.3s;
+}
+
+.skill:hover {
+  transform: translateY(-4px);
+  border-color: var(--purple);
+}
+
+/* PROJECTS */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #1f1f3a;
+  transition: 0.3s;
+}
+
+.card:hover{
+  transform: translateY(-9px);
+  border: 3px solid #8b5cf6;
+}
+
+.card img {
+  width: 100%;
+  display: block;
+}
+
+.card h4 {
+  padding: 16px;
+}
+
+.contacs{
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 16px;
+  margin-bottom: 90px;
+}
+
+.contacs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 10px;
+  
+}
+
+.contac {
+  background: var(--card);
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid #1f1f3a;
+  transition: 0.3s;
+  text-decoration: none;
+  color: #fff;
+}
+
+.contacs h5 {
+  padding: 16px;
+  font-size: 1.6rem;
+  text-align: center;
+  
+}
+
+.contac:hover {
+  transform: translateY(-4px);
+  border-color: var(--purple);
+  background-color: #fff;
+  color: #000000;
+}
